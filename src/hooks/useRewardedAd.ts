@@ -33,7 +33,7 @@ import { useFullScreenAd } from './useFullScreenAd';
 export function useRewardedAd(
   adUnitId: string | null,
   requestOptions: RequestOptions = {},
-): Omit<AdHookReturns, 'adReward'> {
+): AdHookReturns {
   const [rewardedAd, setRewardedAd] = useState<RewardedAd | null>(null);
 
   useDeepCompareEffect(() => {
